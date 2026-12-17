@@ -1,0 +1,6 @@
+{
+  "name": "job-hunt-tools",
+  "private": true,
+  "description": "Password-locks the job hunt tracker page",
+  "dependencies": { "staticrypt": "3.5.4" }
+}
