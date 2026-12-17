@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>/*[|template_title|]*/0</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#f3f5fb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#10162b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1f4d3a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Job hunt">
@@ -17,28 +16,25 @@
 <meta http-equiv="expires" content="0">
 <meta http-equiv="pragma" content="no-cache">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
 <style>
 :root{
-  --bg:#f3f5fb; --panel:#ffffff; --ink:#1d2321; --muted:#5d6763; --line:#dcdcd4; --red:#2346d6; --bad:#b42318;
-  --btn:#2346d6; --btnInk:#ffffff; --focus:#2346d6;
-  --display:"Archivo","Segoe UI",system-ui,sans-serif;
-  --body:"Archivo","Segoe UI",system-ui,sans-serif;
+  --bg:#1f4d3a; --panel:#ffffff; --ink:#18241d; --muted:#4c5b51; --line:#d3dccb; --red:#1f4d3a; --bad:#b5402b;
+  --btn:#1f4d3a; --btnInk:#f4f1df; --focus:#e9a23b;
+  --display:"Young Serif",Georgia,serif;
+  --body:"Atkinson Hyperlegible Next",system-ui,sans-serif;
   color-scheme:light;
 }
-@media (prefers-color-scheme: dark){:root{
-  --bg:#10162b; --panel:#18203a; --ink:#e9ece8; --muted:#a3aba7; --line:#2c3554; --red:#8aa4ff; --bad:#ff8a7a;
-  --btn:#e9ece8; --btnInk:#10162b; --focus:#6d9cf0; color-scheme:dark}}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);
   padding:max(24px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
   display:flex;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh}
-::selection{background:var(--red);color:#fff}
+::selection{background:#e9a23b;color:#18241d}
 .hidden{display:none!important}
-.card{width:100%;max-width:380px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px 24px 24px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.card{width:100%;max-width:380px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px 24px 24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .mark{display:block;width:44px;height:44px;margin-bottom:14px}
-h1{font:700 28px/1.1 var(--display);margin:0 0 8px;text-wrap:balance}
+h1{font:400 30px/1.1 var(--display);margin:0 0 8px;text-wrap:balance}
 p{margin:0 0 18px;color:var(--muted);font-size:15px}
 label.pw{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
 .field{display:flex;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
@@ -61,7 +57,7 @@ label.pw{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
 <body class="staticrypt-body">
 <div id="staticrypt_loading"><div class="spin" role="status" aria-label="Opening the map"></div></div>
 <main id="staticrypt_content" class="card hidden">
-  <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="4" fill="#2346d6"/><path d="M18 14v-3a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v3" fill="none" stroke="#2346d6" stroke-width="3"/><rect x="6" y="24" width="36" height="3" fill="#fff" opacity=".85"/></svg>
+  <svg class="mark" viewBox="12 0 40 58" aria-hidden="true" style="width:auto;height:56px"><g fill="none" stroke="#1f4d3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 54h48" opacity=".5"/><path d="M32 54V44"/><path d="M32 44c-8 0-12-3.5-12-9 7 0 12 3.2 12 9z"/><path d="M32 18c-9 0-13 6-13 12.5S24 42 32 42s13-5 13-11.5S41 18 32 18z" fill="#e9a23b" stroke="#e9a23b"/><path d="M32 18c0-4 1.5-7 4-9"/><path d="M33 13c3-3 7-3 9-2-2 3-6 4-9 2z"/></g></svg>
   <h1>/*[|template_title|]*/0</h1>
   <p>/*[|template_instructions|]*/0</p>
   <form id="staticrypt-form" action="#" method="post" novalidate>
